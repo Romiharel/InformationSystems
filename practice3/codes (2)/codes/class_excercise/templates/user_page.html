@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename= 'style.css') }}">
+</head>
+<body>
+<div class="container">
+<h1>Hello {{ user.nickname }}</h1>
+{% if error %}
+<h2 class="error">{{ error }}</h2>
+{% endif %}
+<h2>you can add new friend by using "?add=friend" or remove by click on remove </h2>
+{% if user.friends | length == 0 %}
+    <p> you dont have friends yet, please add some </p>
+{% else %}
+    <table class="friends-table">
+        {% for friend in user.friends %}
+            <tr>
+                <td>{{ friend }}</td>
+                <td>
+                    <a class="remove-btn" href="/{{ user.user_id }}/{{ user.password }}?remove={{ friend }}">Remove friend</a>
+                </td>
+            </tr>
+        {% endfor %}
+    </table>
+{% endif %}
+
+
+</div>
+</body>
+</html>

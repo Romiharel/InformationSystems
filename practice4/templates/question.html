@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Question {{question_num}}</title>
+        <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename= 'styles.css') }}">
+    </head>
+    <body>
+        <div>
+            <table  border = 2>
+                <tr>
+                    <th colspan="2">Question #{{question_num}}</th>
+                </tr>
+                <tr>
+                    <td colspan="2">{{question.question}}</td>
+                </tr>
+                {% if question.img != "" %}
+                    <tr>
+                        <td colspan="2"><img src="{{url_for('static', filename=question.img)}}" width="700"/></td>
+                    </tr>
+                {% endif %}
+                {% for i in range(4) %}
+
+                    <tr>
+                        <td> <a href="/answer/{{i+1}}">Choose</a> </td>
+                        <td>{{question.answers[i]}} </td>
+                    </tr>
+                {% endfor %}
+            </table>
+            <a href="/">Go back to homepage</a>
+        </div>
+    </body>
+</html>

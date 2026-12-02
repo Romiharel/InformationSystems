@@ -1,0 +1,40 @@
+/* Body styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 20px;
+    background-color: #f7f7f7;
+}
+
+/* Paragraph styling */
+p {
+    color: #333;
+    text-align: center;
+}
+
+/* Important paragraph styling */
+p#important_paragraph {
+    color: #d9534f; /* Elegant red color */
+}
+
+/* Special attention class styling */
+.special_attention {
+    background-color: #5bc0de; /* Elegant blue color */
+}
+
+/* Special dan class styling */
+.special_dan {
+    font-style: italic;
+    background-color: #e67e22; /* Elegant orange color */
+}
+
+/* Special attention class on paragraphs styling */
+p.special_attention {
+    background-color: #e67e22; /* Elegant orange color */
+    text-transform: capitalize;
+    font-style: italic;
+}
+
+/* Headers 3, 4, 5 styling */
+h3, h4, h5 {
+    color: #4cae4c; /* Elegant green color */
+}

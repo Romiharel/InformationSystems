@@ -1,0 +1,43 @@
+<html>
+    <head>
+        <title>Home page</title>
+        <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename= 'styles.css')}}">
+   </head>
+    <body>
+        <div>
+           <h1>Home page - showing how to use the app</h1>
+        </div>
+        <div>
+            <table BORDER=2 CELLPADDING=4>  <! -- Setting the table's borders and cell size -->
+                <tr>   <! -- starting a new row in the table (which will be the header)-->
+                    <th></th>   <! -- starting a new heading to the table -->
+                    <th>Example</th>
+                </tr>
+                <tr>
+                    <td>Usage</td>
+                    <td>http://127.0.0.1:5000/name/year_of_birth/gender</td>
+                </tr>
+                <tr>
+                    <td>name</td>
+                    <td> letters and spaces</td>
+                </tr>
+                <tr>
+                    <td>year of birth</td>
+                    <td> 4 digits</td>
+                </tr>
+                <tr>
+                    <td>gender</td>
+                    <td> f or m (Female or Male)</td>
+                </tr>
+                <tr>
+                    <td>For example:</td>
+                    <td>http://127.0.0.1:5000/Donald Trump/1994/m</td>
+                </tr>
+            </table>
+        </div>
+        <br/><br/>
+        <a href='https://www.w3schools.com/html/html_tables.asp'>For more info about tables in HTML click here</a>
+    </body>
+</html>
+
+

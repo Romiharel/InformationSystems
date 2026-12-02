@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+	<head>
+	</head>
+	<body>
+		{% set wonders_count = (list_of_wonders|length) if list_of_wonders else 0 %}
+        <h2>New {{wonders_count}} Wonders of the World </h2>
+        <table border="1" style="border-collapse: collapse; ">
+            <tr style="background-color: gray">
+                <td> Wonder</td>
+                <td> Date of construction </td>
+                <td> Location </td>
+            </tr>
+            {% for wonder_record in list_of_wonders %}
+			<tr>
+				<td>{{wonder_record.name }} </td>
+				<td>{{wonder_record.construction_date }} </td>
+				<td>{{wonder_record.location }} </td>
+			</tr>
+			{% endfor %}
+        </table>
+	</body>
+</html>
+
+

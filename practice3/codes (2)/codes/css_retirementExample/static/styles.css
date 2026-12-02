@@ -1,0 +1,51 @@
+/* Body styling */
+body {
+    font-family: Arial, sans-serif; /* set font for all texts inside the body */
+    background-color: #f4f4f4; /* set background color to the page */
+    margin: 20px; /* create margins around the body */
+}
+
+/* Container styling */
+div {
+    margin-bottom: 20px; /* create a margin on the bottom part of the dic element */
+}
+
+/* Header styling */
+h1 {
+    color: #008080; /* text color for h1 element */
+    text-align: center /* align h1 to center */
+}
+
+/* Table styling */
+table {
+    border-collapse: collapse;
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #008080;
+    color: white;
+
+}
+
+/* Link styling */
+a {
+    color: #008080;
+    text-decoration: none; /* removing the underline of the link in when not hovered */
+    /* next declarations are used to align link to the center */
+    display: block;
+    text-align: center;
+    margin: 0 auto; /* This centers the link horizontally */
+}
+
+a:hover {
+    text-decoration: underline; /* Applying underline to the link in when hovered */
+}

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename= 'style.css') }}">
+</head>
+<body>
+<div class="container">
+{% if error %}
+<h2 class="error">{{ error }}</h2>
+{% endif %}
+
+<h2>Welcome, please log in or sign up</h2>
+<p>
+to log in to the app, visit the following URL: "/id/password <br/>
+to sign in to the app, go to "/signup" and enter your details as follows: "?id=something&nickname=something&password=something"
+</p>
+
+
+</div>
+</body>
+</html>

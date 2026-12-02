@@ -1,0 +1,9 @@
+question,answer1,answer2,answer3,answer4,correctAnswer,img_file
+What is the value of X in the next expression?,x = 6,x = 7,x = -8,x = 5,2,question_test.png
+Will the next code run properly?,It depends on your python version,"No, there is an important part missing in the code","Yes, the code will run properly","No, there is an error with the import",2,question_1.png
+"What will the app react when we enter route ""/page1"" according to the next code?",We will be redirected to the homepage route,"The app will show the html file of the main page while staying in the ""page1"" route", We will get an error page,All answers are wrong,3,question_2.png
+"Look at the next URL and the code of the app below. 
+What will be returned once we enter that url in the web browser? 
+",Our main character is Batman and our side character is Superman. Batman and Superman are friends.,Our main character is Batman and our side character is Superman. Batman and Superman are friends. They live in the same universe.,Our main character is Superman and our side character is Batman. Batman and Superman are friends. They each live in a different universe.,Our main character is Superman and this is the only character in our story.,1,question_3.png
+How many columns do we have in the next table?,4 columns, 5 columns, 3 columns,The table will not show on page,2,question_4.png
+Look at the next HTML code and choose the correct phrase,"Header 1 will be colored in green, and Header 2 will be colored in brown.","Header 2 will be colored in brown, and Header 3 will be colored in gold.","Header 3 will be colored in gold, and Header 4 will be colored in purple.",None of the phrases are correct.,4,question_5.png

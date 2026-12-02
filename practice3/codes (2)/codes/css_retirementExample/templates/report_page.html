@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<!--
+        This HTML page gets an input parameter i_user_object
+        and prints in an HTML table the user's attributes and their values
+                                                                    -->
+<html>
+    <head>
+		<title>Report Page</title>
+		<link rel="stylesheet" type="text/css" href="{{ url_for('static', filename= 'styles.css')}}">
+		<style>
+
+		</style>
+    </head>
+	<body>
+		<div>
+			<h4>==================================================================</h4>
+			<h1 style="color:orange;"><b> Inputs and Calculations </b></h1>
+			<h4>==================================================================</h4>
+		</div>
+		<div>
+			<table BORDER=2 CELLPADDING=4>
+				<caption style="color:red"><b>Calculations report based on the users' input</b></caption>
+				<tr style="background-color:lightblue;">   <! -- starting a new row in the table (which will be the header) -->
+					<th>Attributes</th>   <! -- starting a new heading to the table -->
+					<th>Value</th>
+				</tr>
+				<tr>
+					<td>Name:</td>      <! -- starting a new table cell -->
+					<td>{{name}}</td>
+				</tr>
+				<tr>
+					<td>Year of Birth:</td>
+					<td>{{year_of_birth}}</td>
+				</tr>
+				<tr>
+					<td>Gender:</td>
+					<td>{{gender}}</td>
+				</tr>
+				<tr>
+					<td>Year Now:</td>
+					<td>{{year_now}}</td>
+				</tr>
+				<tr>
+					<td>Begin Work Age:</td>
+					<td>{{begin_work_age}}</td>
+				</tr>
+				<tr>
+					<td>Retirement Age:</td>
+					<td>{{retirement_age}}</td>
+				</tr>
+				<tr>
+					<td>Started to work at:</td>
+					<td>{{start_work_year}}</td>
+				</tr>
+				<tr>
+					<td>Finish work at:</td>
+					<td>{{end_work_year}}</td>
+				</tr>
+				<tr>
+					<td>Years Left to Work:</td>
+					<td>{{years_left}}</td>
+				</tr>
+			</table>
+			<br/>
+			<br/>
+		</div>
+		<div>
+			<h4>==================================================================</h4>
+		</div>
+
+
+	</body>
+</html>

@@ -1,0 +1,105 @@
+:root {
+  --primary-color: #4a6cf7;
+  --background-color: #f0f2f5;
+  --text-color: #333;
+  --error-color: #d9534f;
+  --error-background: #fdecea;
+  --card-color: #fff;
+  --border-color: #e0e0e0;
+  --row-alt-color: #f7f8fa;
+  --row-hover-color: #e8edff;
+  --font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 40px 16px;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font-family: var(--font-family);
+}
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 32px;
+  background-color: var(--card-color);
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  font-size: 36px;
+  font-family: var(--font-family);
+  color: var(--primary-color);
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 20px;
+  font-family: var(--font-family);
+  color: var(--text-color);
+  margin-bottom: 15px;
+}
+
+h3 {
+  font-size: 18px;
+  font-family: var(--font-family);
+  color: var(--text-color);
+  margin-bottom: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 2px;
+}
+
+table, th, td {
+  border: 1px solid var(--border-color);
+}
+
+th, td {
+  padding: 8px;
+  text-align: left;
+}
+
+.friends-table tr:nth-child(even) {
+  background-color: var(--row-alt-color);
+}
+
+.friends-table tr:hover {
+  background-color: var(--row-hover-color);
+}
+
+.remove-btn {
+  display: inline-block;
+  padding: 4px 10px;
+  font-size: 13px;
+  color: #fff;
+  background-color: var(--error-color);
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.remove-btn:hover {
+  opacity: 0.85;
+}
+
+.error {
+  background-color: var(--error-background);
+  color: var(--error-color);
+  padding: 10px;
+  border-radius: 5px;
+  border-left: 4px solid var(--error-color);
+  margin: 20px 0;
+}
+
+p {
+  font-size: 16px;
+  font-family: var(--font-family);
+  color: var(--text-color);
+  line-height: 1.6;
+  margin-bottom: 10px;
+}

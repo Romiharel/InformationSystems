@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        :root {
+            --secure: green;
+        }
+
+        [data-theme] { padding: .6rem; border: 1px solid #ccc; border-radius: 8px; margin-bottom: .5rem; }
+
+	[data-theme="dark"] { background: #111; color: #eee; }
+
+        a[href^="https://"] { color: var(--secure); }
+    </style>
+</head>
+<body>
+    <p data-theme="light">I have data-theme="light"</p>
+    <p data-theme="dark">I have data-theme="dark"</p>
+    
+
+    <p>
+        <a href="https://example.com">Secure link</a> |
+        <a href="http://example.com">Plain link</a>
+    </p>
+</body>
+</html>

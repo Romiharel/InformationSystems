@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My Trivia App</title>
+        <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename= 'styles.css') }}">
+    </head>
+
+    <body>
+        <div>
+            <h1>Welcome to Trivia App</h1>
+            <img src="https://www.cumberlandforest.com/backwoods/wp-content/uploads/2022/02/trivia-graohic.jpg"
+                 align="middle" width="700">
+            <h3>To enter the trivia please press the button below</h3>
+            <a href="/question">
+                <img src="{{url_for('static', filename='start_button.png')}}" width="100"/>
+            </a>
+            <br/>
+            <p> You are currently in question number {{question_num}} from a total of {{num_of_questions}} questions. </p>
+            <p> To reset the trivia and start over - press the next link:</p>
+            <a href="/restart">Restart Trivia</a>
+        </div>
+    </body>
+</html>
+
